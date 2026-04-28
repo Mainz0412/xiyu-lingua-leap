@@ -11,6 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
+*.pid
 
 # Environment variables
 .env
@@ -33,3 +34,16 @@ bun.lockb
 bun.lock
 *.db
 .mypy_cache/
+
+# Python / local virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+
+# Flask / runtime data
+instance/
+uploads/*
+!uploads/.gitkeep
